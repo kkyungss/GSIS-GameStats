@@ -407,6 +407,10 @@
   {
    "id": "s_fft7yrk",
    "name": "2024-25"
+  },
+  {
+   "id": "s_560sjhx",
+   "name": "2023-24"
   }
  ],
  "players": [
@@ -521,6 +525,24 @@
   {
    "id": "p_u6qhan8",
    "name": "Petra Thomas",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_0wh5gec",
+   "name": "Noa Iizuka",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_ny4pl95",
+   "name": "Seoyul Kim",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_fcflzrm",
+   "name": "Sally Kwon",
    "birthYear": null,
    "photo": null
   }
@@ -735,6 +757,69 @@
    "playerId": "p_u6qhan8",
    "number": "16",
    "order": 9
+  },
+  {
+   "seasonId": "s_560sjhx",
+   "sportId": "basketball",
+   "playerId": "p_rdq8rk2",
+   "number": "2",
+   "order": 0
+  },
+  {
+   "seasonId": "s_560sjhx",
+   "sportId": "basketball",
+   "playerId": "p_gracielle_yu",
+   "number": "11",
+   "order": 1
+  },
+  {
+   "seasonId": "s_560sjhx",
+   "sportId": "basketball",
+   "playerId": "p_lgiuibf",
+   "number": "5",
+   "order": 2
+  },
+  {
+   "seasonId": "s_560sjhx",
+   "sportId": "basketball",
+   "playerId": "p_hannah_yoon",
+   "number": "7",
+   "order": 3
+  },
+  {
+   "seasonId": "s_560sjhx",
+   "sportId": "basketball",
+   "playerId": "p_0wh5gec",
+   "number": "6",
+   "order": 4
+  },
+  {
+   "seasonId": "s_560sjhx",
+   "sportId": "basketball",
+   "playerId": "p_6fthxjs",
+   "number": "3",
+   "order": 5
+  },
+  {
+   "seasonId": "s_560sjhx",
+   "sportId": "basketball",
+   "playerId": "p_s1hrx0t",
+   "number": "9",
+   "order": 6
+  },
+  {
+   "seasonId": "s_560sjhx",
+   "sportId": "basketball",
+   "playerId": "p_ny4pl95",
+   "number": "4",
+   "order": 7
+  },
+  {
+   "seasonId": "s_560sjhx",
+   "sportId": "basketball",
+   "playerId": "p_fcflzrm",
+   "number": "1",
+   "order": 8
   }
  ],
  "games": [
