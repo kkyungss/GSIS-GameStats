@@ -2370,6 +2370,19 @@
      "dnp": false
     }
    }
+  },
+  {
+   "id": "g_fx4pe39",
+   "seasonId": "s_0x1tzwh",
+   "sportId": "basketball",
+   "type": "tournament",
+   "date": "2026-01-24",
+   "opponent": "KIS",
+   "homeAway": "neutral",
+   "ourScore": 27,
+   "oppScore": 33,
+   "notes": "",
+   "lines": {}
   }
  ]
 }
