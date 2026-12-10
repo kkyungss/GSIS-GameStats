@@ -1396,6 +1396,57 @@
       "ast": 4
      },
      "dnp": false
+    },
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 3,
+      "fg2a": 12,
+      "ftm": 1,
+      "fta": 4,
+      "oreb": 2,
+      "dreb": 1,
+      "pf": 2,
+      "stl": 2
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 15,
+      "ftm": 0,
+      "fta": 2,
+      "pf": 2,
+      "stl": 2,
+      "tov": 5
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 6,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 7,
+      "pf": 2,
+      "stl": 2,
+      "tov": 2,
+      "ast": 3
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 1,
+      "oreb": 1,
+      "dreb": 6,
+      "pf": 4,
+      "tov": 1
+     },
+     "dnp": false
     }
    }
   }
