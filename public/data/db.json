@@ -2074,7 +2074,7 @@
    "type": "conference",
    "date": "2026-01-16",
    "opponent": "YISS",
-   "homeAway": "home",
+   "homeAway": "away",
    "ourScore": 34,
    "oppScore": 43,
    "notes": "",
@@ -2261,6 +2261,19 @@
      "dnp": false
     }
    }
+  },
+  {
+   "id": "g_86eg94g",
+   "seasonId": "s_0x1tzwh",
+   "sportId": "basketball",
+   "type": "tournament",
+   "date": "2026-12-10",
+   "opponent": "",
+   "homeAway": "home",
+   "ourScore": "",
+   "oppScore": "",
+   "notes": "",
+   "lines": {}
   }
  ]
 }
