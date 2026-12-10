@@ -1968,6 +1968,104 @@
      "dnp": false
     }
    }
+  },
+  {
+   "id": "g_qc59x35",
+   "seasonId": "s_0x1tzwh",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2025-12-17",
+   "opponent": "CI",
+   "homeAway": "away",
+   "ourScore": 27,
+   "oppScore": 28,
+   "notes": "",
+   "lines": {
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 5,
+      "fg2a": 21,
+      "fg3m": 0,
+      "fg3a": 2,
+      "ftm": 6,
+      "fta": 9,
+      "oreb": 4,
+      "dreb": 6,
+      "pf": 0,
+      "stl": 4,
+      "tov": 4,
+      "ast": 4,
+      "blk": 1
+     },
+     "dnp": false
+    },
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 20,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 3,
+      "fta": 7,
+      "oreb": 3,
+      "dreb": 2,
+      "pf": 0,
+      "stl": 2,
+      "tov": 7,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 6,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 2,
+      "pf": 4,
+      "stl": 2,
+      "tov": 6,
+      "ast": 1,
+      "blk": 0
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 9,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 4,
+      "oreb": 7,
+      "dreb": 7,
+      "pf": 4,
+      "stl": 2,
+      "tov": 3,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_skylar_park": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 2,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 3,
+      "tov": 4
+     },
+     "dnp": false
+    }
+   }
   }
  ]
 }
