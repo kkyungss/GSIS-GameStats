@@ -2072,13 +2072,98 @@
    "seasonId": "s_0x1tzwh",
    "sportId": "basketball",
    "type": "conference",
-   "date": "2026-12-10",
-   "opponent": "",
+   "date": "2026-01-16",
+   "opponent": "YISS",
    "homeAway": "home",
-   "ourScore": "",
-   "oppScore": "",
+   "ourScore": 34,
+   "oppScore": 43,
    "notes": "",
-   "lines": {}
+   "lines": {
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 6,
+      "fg2a": 16,
+      "fg3m": 1,
+      "fg3a": 3,
+      "ftm": 4,
+      "fta": 11,
+      "oreb": 1,
+      "dreb": 5,
+      "pf": 4,
+      "stl": 5,
+      "tov": 7,
+      "ast": 2
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 6,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 4,
+      "dreb": 6,
+      "pf": 2,
+      "stl": 1,
+      "tov": 8,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 9,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 8,
+      "pf": 2,
+      "stl": 3,
+      "tov": 4,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 5,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 8,
+      "dreb": 7,
+      "pf": 4,
+      "stl": 1,
+      "tov": 0,
+      "ast": 4
+     },
+     "dnp": false
+    },
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 20,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 0,
+      "pf": 2,
+      "stl": 0,
+      "tov": 3
+     },
+     "dnp": false
+    }
+   }
   },
   {
    "id": "g_wvyiobj",
