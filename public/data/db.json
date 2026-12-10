@@ -670,70 +670,70 @@
    "seasonId": "s_fft7yrk",
    "sportId": "basketball",
    "playerId": "p_lgiuibf",
-   "number": "",
+   "number": "1",
    "order": 0
   },
   {
    "seasonId": "s_fft7yrk",
    "sportId": "basketball",
    "playerId": "p_rdq8rk2",
-   "number": "",
+   "number": "2",
    "order": 1
   },
   {
    "seasonId": "s_fft7yrk",
    "sportId": "basketball",
    "playerId": "p_6fthxjs",
-   "number": "",
+   "number": "3",
    "order": 2
   },
   {
    "seasonId": "s_fft7yrk",
    "sportId": "basketball",
    "playerId": "p_m0qhosc",
-   "number": "",
+   "number": "4",
    "order": 3
   },
   {
    "seasonId": "s_fft7yrk",
    "sportId": "basketball",
    "playerId": "p_hannah_yoon",
-   "number": "",
+   "number": "7",
    "order": 4
   },
   {
    "seasonId": "s_fft7yrk",
    "sportId": "basketball",
    "playerId": "p_s1hrx0t",
-   "number": "",
+   "number": "9",
    "order": 5
   },
   {
    "seasonId": "s_fft7yrk",
    "sportId": "basketball",
    "playerId": "p_5cv4aie",
-   "number": "",
+   "number": "10",
    "order": 6
   },
   {
    "seasonId": "s_fft7yrk",
    "sportId": "basketball",
    "playerId": "p_gracielle_yu",
-   "number": "",
+   "number": "11",
    "order": 7
   },
   {
    "seasonId": "s_fft7yrk",
    "sportId": "basketball",
    "playerId": "p_4bqsrvu",
-   "number": "",
+   "number": "14",
    "order": 8
   },
   {
    "seasonId": "s_fft7yrk",
    "sportId": "basketball",
    "playerId": "p_u6qhan8",
-   "number": "",
+   "number": "16",
    "order": 9
   }
  ],
@@ -2699,6 +2699,134 @@
      "dnp": false
     }
    }
+  },
+  {
+   "id": "g_fxcw970",
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2024-11-20",
+   "opponent": "HHS",
+   "homeAway": "away",
+   "ourScore": 24,
+   "oppScore": 35,
+   "notes": "",
+   "lines": {
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 14,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 2,
+      "dreb": 2,
+      "pf": 1,
+      "stl": 5,
+      "tov": 3,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_rdq8rk2": {
+     "s": {
+      "tov": 1
+     },
+     "dnp": false
+    },
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 6,
+      "fg3m": 0,
+      "fg3a": 2,
+      "ftm": 1,
+      "fta": 4,
+      "oreb": 1,
+      "dreb": 5,
+      "pf": 0,
+      "stl": 3,
+      "tov": 13,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "oreb": 1,
+      "dreb": 1,
+      "pf": 0,
+      "stl": 1,
+      "tov": 1
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 11,
+      "fg3m": 0,
+      "fg3a": 4,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 5,
+      "dreb": 3,
+      "pf": 0,
+      "stl": 0,
+      "tov": 4
+     },
+     "dnp": false
+    },
+    "p_5cv4aie": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 8,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 3,
+      "fta": 4,
+      "oreb": 10,
+      "dreb": 7,
+      "pf": 1,
+      "stl": 1,
+      "tov": 2,
+      "ast": 1,
+      "blk": 2
+     },
+     "dnp": false
+    },
+    "p_u6qhan8": {
+     "s": {
+      "fg2m": 4,
+      "fg2a": 15,
+      "fg3m": 2,
+      "fg3a": 7,
+      "ftm": 6,
+      "fta": 6,
+      "oreb": 1,
+      "dreb": 10,
+      "pf": 2,
+      "stl": 6,
+      "tov": 2,
+      "blk": 5
+     },
+     "dnp": false
+    }
+   }
+  },
+  {
+   "id": "g_3isljl6",
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2024-11-22",
+   "opponent": "SIS",
+   "homeAway": "away",
+   "ourScore": 35,
+   "oppScore": 33,
+   "notes": "",
+   "lines": {}
   }
  ]
 }
