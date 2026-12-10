@@ -1868,6 +1868,106 @@
      "dnp": false
     }
    }
+  },
+  {
+   "id": "g_hin5y56",
+   "seasonId": "s_0x1tzwh",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2025-12-12",
+   "opponent": "SFS",
+   "homeAway": "away",
+   "ourScore": 21,
+   "oppScore": 55,
+   "notes": "",
+   "lines": {
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 2,
+      "fg3m": 1,
+      "fg2a": 9,
+      "fg3a": 2,
+      "ftm": 5,
+      "fta": 6,
+      "oreb": 1,
+      "dreb": 4,
+      "pf": 1,
+      "stl": 7,
+      "tov": 11,
+      "ast": 3
+     },
+     "dnp": false
+    },
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 3,
+      "fg2a": 14,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 1,
+      "fta": 7,
+      "oreb": 0,
+      "dreb": 3,
+      "pf": 3,
+      "stl": 1,
+      "tov": 14
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 5,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 1,
+      "tov": 2
+     },
+     "dnp": false
+    },
+    "p_skylar_park": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 1,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 1,
+      "pf": 0,
+      "stl": 2,
+      "tov": 1,
+      "ast": 0
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 7,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 3,
+      "pf": 3,
+      "stl": 0,
+      "tov": 5,
+      "ast": 2
+     },
+     "dnp": false
+    },
+    "p_sonia_kline": {
+     "s": {
+      "tov": 1
+     },
+     "dnp": false
+    }
+   }
   }
  ]
 }
