@@ -1748,6 +1748,126 @@
      "dnp": true
     }
    }
+  },
+  {
+   "id": "g_eh7n5xz",
+   "seasonId": "s_0x1tzwh",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2025-12-10",
+   "opponent": "SIS",
+   "homeAway": "home",
+   "ourScore": 38,
+   "oppScore": 52,
+   "notes": "",
+   "lines": {
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 9,
+      "fg3m": 2,
+      "fg3a": 6,
+      "ftm": 9,
+      "fta": 12,
+      "oreb": 2,
+      "dreb": 4,
+      "pf": 3,
+      "stl": 5,
+      "tov": 3,
+      "ast": 3
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 3,
+      "fg2a": 10,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 3,
+      "fta": 4,
+      "oreb": 1,
+      "dreb": 7,
+      "pf": 3,
+      "stl": 1,
+      "tov": 6,
+      "ast": 0,
+      "blk": 0
+     },
+     "dnp": false
+    },
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 18,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 1,
+      "fta": 10,
+      "oreb": 1,
+      "dreb": 0,
+      "pf": 3,
+      "stl": 2,
+      "tov": 9
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 4,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 5,
+      "pf": 5,
+      "stl": 1,
+      "tov": 0
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 4,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 5,
+      "dreb": 7,
+      "pf": 3,
+      "stl": 5,
+      "tov": 5,
+      "ast": 2
+     },
+     "dnp": false
+    },
+    "p_sonia_kline": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 1,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 0,
+      "pf": 1,
+      "stl": 0,
+      "tov": 0
+     },
+     "dnp": false
+    },
+    "p_skylar_park": {
+     "s": {
+      "tov": 1
+     },
+     "dnp": false
+    }
+   }
   }
  ]
 }
