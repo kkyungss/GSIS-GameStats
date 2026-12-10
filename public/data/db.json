@@ -971,6 +971,230 @@
      "s": {}
     }
    }
+  },
+  {
+   "id": "g_clmg0an",
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2026-12-02",
+   "opponent": "CDS",
+   "homeAway": "home",
+   "ourScore": 28,
+   "oppScore": 33,
+   "notes": "",
+   "lines": {
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 12,
+      "ftm": 4,
+      "fta": 14,
+      "oreb": 4,
+      "dreb": 3,
+      "pf": 3,
+      "stl": 3,
+      "tov": 6,
+      "ast": 2
+     },
+     "dnp": false
+    },
+    "p_sonia_kline": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 2,
+      "dreb": 2,
+      "pf": 1,
+      "stl": 1,
+      "tov": 2
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 4,
+      "fg2a": 12,
+      "ftm": 0,
+      "fta": 3,
+      "oreb": 2,
+      "dreb": 8,
+      "pf": 1,
+      "stl": 1,
+      "tov": 14,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_yoobin_song": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 12,
+      "oreb": 1,
+      "dreb": 3,
+      "pf": 3,
+      "stl": 2,
+      "tov": 9
+     },
+     "dnp": false
+    },
+    "p_rachel_kang": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 5,
+      "ftm": 1,
+      "fta": 4,
+      "oreb": 2,
+      "dreb": 4,
+      "pf": 1,
+      "stl": 3,
+      "tov": 6,
+      "ast": 2
+     },
+     "dnp": false
+    },
+    "p_vivi_courliss": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 1,
+      "ftm": 0,
+      "oreb": 5,
+      "dreb": 3,
+      "stl": 1,
+      "tov": 3
+     },
+     "dnp": false
+    },
+    "p_minji_park": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 3,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 1,
+      "pf": 1,
+      "stl": 1,
+      "tov": 2
+     },
+     "dnp": false
+    },
+    "p_rosemary_cheong": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 4,
+      "ftm": 1,
+      "fta": 3,
+      "oreb": 3,
+      "dreb": 2,
+      "pf": 3,
+      "stl": 3,
+      "ast": 1
+     },
+     "dnp": false
+    }
+   }
+  },
+  {
+   "id": "g_ujyks1o",
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2026-12-09",
+   "opponent": "DMHS",
+   "homeAway": "away",
+   "ourScore": 14,
+   "oppScore": 19,
+   "notes": "",
+   "lines": {
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 20,
+      "ftm": 0,
+      "fta": 7,
+      "oreb": 9,
+      "dreb": 2,
+      "pf": 3,
+      "tov": 6
+     },
+     "dnp": false
+    },
+    "p_sonia_kline": {
+     "s": {
+      "pf": 1,
+      "stl": 1
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 16,
+      "ftm": 1,
+      "fta": 3,
+      "oreb": 4,
+      "dreb": 6,
+      "pf": 5,
+      "stl": 5,
+      "tov": 6,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_yoobin_song": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 7,
+      "oreb": 2,
+      "dreb": 4,
+      "pf": 1,
+      "stl": 4,
+      "tov": 5,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_rachel_kang": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 6,
+      "dreb": 2,
+      "pf": 1,
+      "stl": 5,
+      "tov": 8
+     },
+     "dnp": false
+    },
+    "p_vivi_courliss": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 6,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 7,
+      "dreb": 5,
+      "pf": 1,
+      "stl": 7,
+      "tov": 3,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_minji_park": {
+     "s": {
+      "fg2a": 5,
+      "oreb": 2,
+      "tov": 4
+     },
+     "dnp": false
+    },
+    "p_rosemary_cheong": {
+     "s": {
+      "fg2a": 1
+     },
+     "dnp": false
+    }
+   }
   }
  ]
 }
