@@ -39,7 +39,7 @@ export default function RostersAdmin() {
   const seasons = [...db.seasons].sort((a, b) => b.name.localeCompare(a.name));
   const [seasonId, setSeasonId] = useState(seasons[0]?.id || '');
   const [sportId, setSportId] = useState(db.sports.find((s) => s.active)?.id || db.sports[0].id);
-  const [pick, setPick] = useState('');
+  const [search, setSearch] = useState('');
   const [copyFrom, setCopyFrom] = useState('');
 
   const list = roster(db, seasonId, sportId);
@@ -47,11 +47,27 @@ export default function RostersAdmin() {
   const available = db.players.filter((p) => !registered.has(p.id)).sort((a, b) => a.name.localeCompare(b.name));
   const sport = db.sports.find((s) => s.id === sportId);
 
+  // Search for players to register: matches any part of the name, ignoring case and extra spaces.
+  const norm = (t) => t.toLowerCase().replace(/\s+/g, ' ').trim();
+  const q = norm(search);
+  const matches = q ? available.filter((p) => norm(p.name).includes(q)).slice(0, 8) : [];
+  const seasonName = (id) => db.seasons.find((s) => s.id === id)?.name || '';
+  // The player's most recent registration (any sport), to tell players with similar names apart.
+  const lastReg = (pid) => db.rosters.filter((r) => r.playerId === pid)
+    .sort((a, b) => seasonName(b.seasonId).localeCompare(seasonName(a.seasonId)))[0];
+  // Their jersey number from the latest season in this sport, so it doesn't have to be typed again.
+  const lastNumber = (pid) => db.rosters.filter((r) => r.playerId === pid && r.sportId === sportId && r.number !== '' && r.number != null)
+    .sort((a, b) => seasonName(b.seasonId).localeCompare(seasonName(a.seasonId)))[0]?.number ?? '';
+
   const editReg = (pid, mut) => update((d) => mut(d.rosters.find((r) => r.seasonId === seasonId && r.sportId === sportId && r.playerId === pid)));
-  const addPlayer = () => {
-    if (!pick) return;
-    update((d) => d.rosters.push({ seasonId, sportId, playerId: pick, number: '', order: list.length }));
-    setPick('');
+  const addPlayer = (pid) => {
+    if (!pid) return;
+    update((d) => d.rosters.push({ seasonId, sportId, playerId: pid, number: lastNumber(pid), order: list.length }));
+    setSearch('');
+  };
+  const onSearchKey = (e) => {
+    if (e.key === 'Enter' && matches.length) { e.preventDefault(); addPlayer(matches[0].id); }
+    if (e.key === 'Escape') setSearch('');
   };
   const removePlayer = (r) => {
     const used = db.games.some((g) => g.seasonId === seasonId && g.sportId === sportId && g.lines?.[r.playerId]);
@@ -114,12 +130,37 @@ export default function RostersAdmin() {
             </table>
           </div>
           {!list.length && <div className="empty">Nobody registered for {sport.name} in this season yet.</div>}
+          <div className="card register" style={{ marginTop: 12 }}>
+            <label className="small muted" style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>Register a player for {sport.name} {seasonName(seasonId)}
+              <input type="search" value={search} onChange={(e) => setSearch(e.target.value)} onKeyDown={onSearchKey}
+                placeholder="Type part of a name, e.g. kang" style={{ maxWidth: 360 }} autoComplete="off" />
+            </label>
+            {q && (matches.length ? (
+              <ul className="search-results">
+                {matches.map((p, i) => {
+                  const last = lastReg(p.id);
+                  return (
+                    <li key={p.id} className={i === 0 ? 'first' : ''}>
+                      <span className="nm">{p.name}</span>
+                      <span className="muted small">
+                        {[p.birthYear && `Born ${p.birthYear}`,
+                          last && `${seasonName(last.seasonId)} ${db.sports.find((s) => s.id === last.sportId)?.name || ''}${last.number ? ` #${last.number}` : ''}`]
+                          .filter(Boolean).join(' · ') || 'Not registered before'}
+                      </span>
+                      <span className="spacer" />
+                      <button className="btn small primary" onClick={() => addPlayer(p.id)}>+ Register{lastNumber(p.id) !== '' ? ` as #${lastNumber(p.id)}` : ''}</button>
+                    </li>
+                  );
+                })}
+              </ul>
+            ) : (
+              <p className="small muted" style={{ margin: '8px 0 0' }}>
+                No unregistered player matches "{search.trim()}". {db.players.some((p) => registered.has(p.id) && norm(p.name).includes(q)) ? 'They may already be on this roster. ' : ''}New players are added on the Players tab.
+              </p>
+            ))}
+            {q && matches.length > 0 && <p className="small muted" style={{ margin: '6px 0 0' }}>Enter registers the first result. Esc clears.</p>}
+          </div>
           <div className="row" style={{ marginTop: 12 }}>
-            <select value={pick} onChange={(e) => setPick(e.target.value)}>
-              <option value="">Choose a player…</option>
-              {available.map((p) => <option key={p.id} value={p.id}>{p.name}{p.birthYear ? ` (${p.birthYear})` : ''}</option>)}
-            </select>
-            <button className="btn primary" onClick={addPlayer} disabled={!pick}>+ Register</button>
             <span className="spacer" />
             <select value={copyFrom} onChange={(e) => setCopyFrom(e.target.value)}>
               <option value="">Copy roster from…</option>
