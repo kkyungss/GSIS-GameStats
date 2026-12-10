@@ -3550,6 +3550,144 @@
      "dnp": false
     }
    }
+  },
+  {
+   "id": "g_67t2p6y",
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2025-01-08",
+   "opponent": "YISS",
+   "homeAway": "away",
+   "ourScore": 29,
+   "oppScore": 26,
+   "notes": "",
+   "lines": {
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 4,
+      "fg2a": 12,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 4,
+      "fta": 5,
+      "dreb": 3,
+      "pf": 2,
+      "stl": 3,
+      "tov": 7
+     },
+     "dnp": false
+    },
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 4,
+      "fg3m": 0,
+      "fg3a": 2,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 4,
+      "dreb": 5,
+      "stl": 4,
+      "tov": 13,
+      "ast": 7,
+      "blk": 1
+     },
+     "dnp": false
+    },
+    "p_m0qhosc": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 2,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "pf": 1,
+      "stl": 0,
+      "tov": 1
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 1,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 1,
+      "pf": 3,
+      "stl": 0,
+      "tov": 2,
+      "ast": 0
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 6,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 2,
+      "pf": 2,
+      "stl": 2,
+      "tov": 10
+     },
+     "dnp": false
+    },
+    "p_5cv4aie": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 3,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 2,
+      "fta": 4,
+      "oreb": 3,
+      "dreb": 10,
+      "pf": 2,
+      "stl": 3,
+      "tov": 5,
+      "ast": 1,
+      "blk": 1
+     },
+     "dnp": false
+    },
+    "p_4bqsrvu": {
+     "s": {
+      "fg2a": 1,
+      "tov": 1
+     },
+     "dnp": false
+    },
+    "p_u6qhan8": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 4,
+      "fg3m": 1,
+      "fg3a": 6,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 3,
+      "dreb": 8,
+      "pf": 1,
+      "stl": 7,
+      "tov": 7,
+      "ast": 0,
+      "blk": 8
+     },
+     "dnp": false
+    }
+   }
   }
  ]
 }
