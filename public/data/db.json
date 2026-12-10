@@ -155,15 +155,6 @@
      "leader": true
     },
     {
-     "key": "blk",
-     "abbr": "Blocks",
-     "label": "Blocks",
-     "type": "input",
-     "format": "int",
-     "visible": true,
-     "leader": false
-    },
-    {
      "key": "tov",
      "abbr": "TO",
      "label": "Turnovers",
@@ -189,6 +180,15 @@
      "format": "int",
      "visible": true,
      "leader": true
+    },
+    {
+     "key": "blk",
+     "abbr": "Blocks",
+     "label": "Blocks",
+     "type": "input",
+     "format": "int",
+     "visible": true,
+     "leader": false
     }
    ]
   },
