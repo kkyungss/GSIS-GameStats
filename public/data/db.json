@@ -4299,6 +4299,379 @@
      "dnp": false
     }
    }
+  },
+  {
+   "id": "g_i9qrwr9",
+   "seasonId": "s_560sjhx",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2023-12-01",
+   "opponent": "YISS",
+   "homeAway": "home",
+   "ourScore": 15,
+   "oppScore": 27,
+   "notes": "",
+   "lines": {
+    "p_rdq8rk2": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 3,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 1,
+      "pf": 3,
+      "stl": 3,
+      "tov": 10,
+      "ast": 1,
+      "blk": 1
+     },
+     "dnp": false
+    },
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 9,
+      "fg3m": 0,
+      "fg3a": 2,
+      "ftm": 1,
+      "fta": 7,
+      "oreb": 5,
+      "dreb": 1,
+      "pf": 1,
+      "stl": 5,
+      "tov": 12,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 5,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 4,
+      "pf": 2,
+      "stl": 0,
+      "tov": 4,
+      "blk": 1
+     },
+     "dnp": false
+    },
+    "p_0wh5gec": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 6,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 6,
+      "pf": 1,
+      "stl": 2,
+      "tov": 5
+     },
+     "dnp": false
+    },
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 12,
+      "fg3m": 1,
+      "fg3a": 2,
+      "ftm": 5,
+      "fta": 10,
+      "oreb": 2,
+      "dreb": 8,
+      "pf": 4,
+      "stl": 6,
+      "tov": 6,
+      "blk": 1
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 2,
+      "oreb": 1,
+      "pf": 3,
+      "stl": 0,
+      "tov": 1
+     },
+     "dnp": false
+    }
+   }
+  },
+  {
+   "id": "g_goyljum",
+   "seasonId": "s_560sjhx",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2023-12-06",
+   "opponent": "SIS",
+   "homeAway": "away",
+   "ourScore": 16,
+   "oppScore": 30,
+   "notes": "",
+   "lines": {
+    "p_rdq8rk2": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 1,
+      "fg3m": 1,
+      "fg3a": 1,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 2,
+      "pf": 0,
+      "stl": 0,
+      "tov": 6,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 6,
+      "fg3m": 0,
+      "fg3a": 2,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 2,
+      "dreb": 5,
+      "pf": 1,
+      "stl": 1,
+      "tov": 4,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 2,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 2,
+      "pf": 1,
+      "stl": 2
+     },
+     "dnp": false
+    },
+    "p_0wh5gec": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 6,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 6,
+      "pf": 3,
+      "tov": 3,
+      "stl": 1
+     },
+     "dnp": false
+    },
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 4,
+      "fg3m": 0,
+      "fg3a": 3,
+      "ftm": 1,
+      "fta": 6,
+      "oreb": 2,
+      "dreb": 5,
+      "pf": 0,
+      "stl": 3,
+      "tov": 6,
+      "ast": 2,
+      "blk": 2
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 4,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "pf": 1,
+      "stl": 1,
+      "tov": 1,
+      "ast": 3,
+      "blk": 1
+     },
+     "dnp": false
+    },
+    "p_fcflzrm": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 9,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 2,
+      "pf": 2,
+      "stl": 1,
+      "tov": 2,
+      "ast": 1
+     },
+     "dnp": false
+    }
+   }
+  },
+  {
+   "id": "g_vbbo7ej",
+   "seasonId": "s_560sjhx",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2023-12-14",
+   "opponent": "CI",
+   "homeAway": "home",
+   "ourScore": 15,
+   "oppScore": 29,
+   "notes": "",
+   "lines": {
+    "p_rdq8rk2": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 3,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "tov": 2
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "oreb": 1,
+      "dreb": 1
+     },
+     "dnp": false
+    },
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 10,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 1,
+      "fta": 4,
+      "oreb": 1,
+      "dreb": 2,
+      "pf": 1,
+      "stl": 3,
+      "tov": 13
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 1,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 3,
+      "pf": 1,
+      "stl": 0,
+      "tov": 1,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_0wh5gec": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 2,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 9,
+      "pf": 0,
+      "stl": 2,
+      "tov": 3
+     },
+     "dnp": false
+    },
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 7,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 1,
+      "fta": 6,
+      "oreb": 2,
+      "dreb": 11,
+      "pf": 1,
+      "stl": 3,
+      "tov": 8,
+      "ast": 3,
+      "blk": 2
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 4,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 1,
+      "pf": 4,
+      "stl": 0,
+      "tov": 2
+     },
+     "dnp": false
+    },
+    "p_fcflzrm": {
+     "s": {
+      "fg2m": 3,
+      "fg2a": 11,
+      "fg3m": 1,
+      "fg3a": 1,
+      "ftm": 2,
+      "fta": 6,
+      "oreb": 1,
+      "dreb": 1,
+      "pf": 1,
+      "stl": 0,
+      "tov": 7
+     },
+     "dnp": false
+    }
+   }
   }
  ]
 }
