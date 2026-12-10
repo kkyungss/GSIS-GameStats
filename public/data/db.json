@@ -2382,7 +2382,219 @@
    "ourScore": 27,
    "oppScore": 33,
    "notes": "",
-   "lines": {}
+   "lines": {
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 5,
+      "fg2a": 12,
+      "fg3m": 0,
+      "fg3a": 6,
+      "ftm": 3,
+      "fta": 8,
+      "oreb": 1,
+      "dreb": 4,
+      "pf": 1,
+      "stl": 6,
+      "tov": 5,
+      "ast": 3
+     },
+     "dnp": false
+    },
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 11,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 2,
+      "pf": 3,
+      "stl": 2,
+      "tov": 10
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 7,
+      "fg3m": 0,
+      "fg3a": 2,
+      "ftm": 0,
+      "fta": 1,
+      "oreb": 2,
+      "dreb": 9,
+      "pf": 2,
+      "stl": 0,
+      "tov": 5
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 11,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 1,
+      "fta": 4,
+      "oreb": 4,
+      "dreb": 8,
+      "pf": 0,
+      "stl": 0,
+      "tov": 7,
+      "ast": 3
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 3,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 1,
+      "pf": 5,
+      "stl": 0,
+      "tov": 1
+     },
+     "dnp": false
+    },
+    "p_skylar_park": {
+     "s": {
+      "tov": 1,
+      "dreb": 4,
+      "ast": 1
+     },
+     "dnp": false
+    }
+   }
+  },
+  {
+   "id": "g_2s1uxbw",
+   "seasonId": "s_0x1tzwh",
+   "sportId": "basketball",
+   "type": "tournament",
+   "date": "2026-01-24",
+   "opponent": "OMHS",
+   "homeAway": "neutral",
+   "ourScore": 53,
+   "oppScore": 43,
+   "notes": "",
+   "lines": {
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 5,
+      "fg2a": 12,
+      "fg3m": 1,
+      "fg3a": 1,
+      "ftm": 4,
+      "fta": 8,
+      "oreb": 3,
+      "dreb": 3,
+      "pf": 0,
+      "stl": 7,
+      "tov": 4,
+      "ast": 3
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 7,
+      "fg2a": 19,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 6,
+      "oreb": 17,
+      "dreb": 5,
+      "pf": 1,
+      "stl": 1,
+      "tov": 2,
+      "ast": 2
+     },
+     "dnp": false
+    },
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 5,
+      "fg2a": 21,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 1,
+      "fta": 3,
+      "oreb": 2,
+      "dreb": 1,
+      "pf": 0,
+      "tov": 5,
+      "ast": 2
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 3,
+      "fg2a": 8,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 2,
+      "dreb": 2,
+      "pf": 1,
+      "tov": 4,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 9,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 6,
+      "dreb": 6,
+      "pf": 2,
+      "stl": 1,
+      "tov": 6,
+      "ast": 0,
+      "blk": 3
+     },
+     "dnp": false
+    },
+    "p_skylar_park": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 2,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 2,
+      "pf": 0,
+      "stl": 0,
+      "tov": 1,
+      "ast": 0,
+      "blk": 0
+     },
+     "dnp": false
+    },
+    "p_rachel_kang": {
+     "s": {
+      "stl": 1,
+      "tov": 1
+     },
+     "dnp": false
+    }
+   }
   }
  ]
 }
