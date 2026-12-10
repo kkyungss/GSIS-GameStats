@@ -1280,6 +1280,94 @@
      "dnp": false
     }
    }
+  },
+  {
+   "id": "g_5gk2spu",
+   "seasonId": "s_0x1tzwh",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2025-11-19",
+   "opponent": "CI",
+   "homeAway": "home",
+   "ourScore": 46,
+   "oppScore": 30,
+   "notes": "",
+   "lines": {
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 7,
+      "fg2a": 16,
+      "fg3m": 1,
+      "fg3a": 1,
+      "ftm": 4,
+      "fta": 6,
+      "oreb": 1,
+      "dreb": 7,
+      "pf": 2,
+      "stl": 1,
+      "tov": 10,
+      "ast": 7
+     },
+     "dnp": false
+    },
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 5,
+      "fg2a": 18,
+      "ftm": 2,
+      "fta": 4,
+      "dreb": 5,
+      "pf": 2,
+      "stl": 3,
+      "tov": 7,
+      "ast": 4
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 3,
+      "fg2a": 4,
+      "oreb": 2,
+      "dreb": 9,
+      "pf": 1,
+      "tov": 4,
+      "ast": 2
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 7,
+      "oreb": 1,
+      "dreb": 4,
+      "pf": 3,
+      "tov": 4
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 5,
+      "ftm": 1,
+      "fta": 5,
+      "oreb": 6,
+      "dreb": 7,
+      "pf": 2,
+      "ast": 2
+     },
+     "dnp": false
+    },
+    "p_skylar_park": {
+     "s": {
+      "oreb": 1,
+      "dreb": 1
+     },
+     "dnp": false
+    }
+   }
   }
  ]
 }
