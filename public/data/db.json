@@ -1,0 +1,976 @@
+{
+ "version": 1,
+ "team": {
+  "name": "GSIS"
+ },
+ "sports": [
+  {
+   "id": "basketball",
+   "name": "Basketball",
+   "active": true,
+   "defs": [
+    {
+     "key": "fg2m",
+     "abbr": "2PT M",
+     "label": "2-point field goals made",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "fg2a",
+     "abbr": "2PT A",
+     "label": "2-point field goals attempted",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "fg2pct",
+     "abbr": "2PT%",
+     "label": "2-point percentage",
+     "type": "formula",
+     "formula": "fg2m / fg2a",
+     "format": "pct",
+     "visible": true
+    },
+    {
+     "key": "fg3m",
+     "abbr": "3PT M",
+     "label": "3-point field goals made",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "fg3a",
+     "abbr": "3PT A",
+     "label": "3-point field goals attempted",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "fg3pct",
+     "abbr": "3PT%",
+     "label": "3-point percentage",
+     "type": "formula",
+     "formula": "fg3m / fg3a",
+     "format": "pct",
+     "visible": true
+    },
+    {
+     "key": "fgm",
+     "abbr": "FG M",
+     "label": "Field goals made (2PT + 3PT)",
+     "type": "formula",
+     "formula": "fg2m + fg3m",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "fga",
+     "abbr": "FG A",
+     "label": "Field goals attempted (2PT + 3PT)",
+     "type": "formula",
+     "formula": "fg2a + fg3a",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "fgpct",
+     "abbr": "FG%",
+     "label": "Field goal percentage",
+     "type": "formula",
+     "formula": "fgm / fga",
+     "format": "pct",
+     "visible": true
+    },
+    {
+     "key": "ftm",
+     "abbr": "FT M",
+     "label": "Free throws made",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "fta",
+     "abbr": "FT A",
+     "label": "Free throws attempted",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "ftpct",
+     "abbr": "FT%",
+     "label": "Free throw percentage",
+     "type": "formula",
+     "formula": "ftm / fta",
+     "format": "pct",
+     "visible": true
+    },
+    {
+     "key": "oreb",
+     "abbr": "OFF R",
+     "label": "Offensive rebounds",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "dreb",
+     "abbr": "DEF R",
+     "label": "Defensive rebounds",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "reb",
+     "abbr": "Total R",
+     "label": "Total rebounds",
+     "type": "formula",
+     "formula": "oreb + dreb",
+     "format": "int",
+     "visible": true,
+     "leader": true
+    },
+    {
+     "key": "pf",
+     "abbr": "Fouls",
+     "label": "Personal fouls",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "stl",
+     "abbr": "Steals",
+     "label": "Steals",
+     "type": "input",
+     "format": "int",
+     "visible": true,
+     "leader": true
+    },
+    {
+     "key": "blk",
+     "abbr": "Blocks",
+     "label": "Blocks",
+     "type": "input",
+     "format": "int",
+     "visible": true,
+     "leader": true
+    },
+    {
+     "key": "tov",
+     "abbr": "TO",
+     "label": "Turnovers",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "ast",
+     "abbr": "Assists",
+     "label": "Assists",
+     "type": "input",
+     "format": "int",
+     "visible": true,
+     "leader": true
+    },
+    {
+     "key": "pts",
+     "abbr": "PTS",
+     "label": "Total points",
+     "type": "formula",
+     "formula": "2 * fg2m + 3 * fg3m + ftm",
+     "format": "int",
+     "visible": true,
+     "leader": true
+    }
+   ]
+  },
+  {
+   "id": "volleyball",
+   "name": "Volleyball",
+   "active": false,
+   "defs": [
+    {
+     "key": "k",
+     "abbr": "K",
+     "label": "Kills",
+     "type": "input",
+     "format": "int",
+     "visible": true,
+     "leader": true
+    },
+    {
+     "key": "e",
+     "abbr": "E",
+     "label": "Attack errors",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "ta",
+     "abbr": "TA",
+     "label": "Total attacks",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "hitpct",
+     "abbr": "Hit%",
+     "label": "Hitting percentage",
+     "type": "formula",
+     "formula": "(k - e) / ta",
+     "format": "pct1",
+     "visible": true
+    },
+    {
+     "key": "ast",
+     "abbr": "A",
+     "label": "Assists",
+     "type": "input",
+     "format": "int",
+     "visible": true,
+     "leader": true
+    },
+    {
+     "key": "sa",
+     "abbr": "SA",
+     "label": "Service aces",
+     "type": "input",
+     "format": "int",
+     "visible": true,
+     "leader": true
+    },
+    {
+     "key": "se",
+     "abbr": "SE",
+     "label": "Service errors",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "dig",
+     "abbr": "Digs",
+     "label": "Digs",
+     "type": "input",
+     "format": "int",
+     "visible": true,
+     "leader": true
+    },
+    {
+     "key": "bs",
+     "abbr": "BS",
+     "label": "Block solos",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "ba",
+     "abbr": "BA",
+     "label": "Block assists",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "blk",
+     "abbr": "Blocks",
+     "label": "Total blocks (solo + half of assists)",
+     "type": "formula",
+     "formula": "bs + ba / 2",
+     "format": "dec1",
+     "visible": true
+    },
+    {
+     "key": "pts",
+     "abbr": "PTS",
+     "label": "Points (kills + aces + blocks)",
+     "type": "formula",
+     "formula": "k + sa + bs + ba / 2",
+     "format": "dec1",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "soccer",
+   "name": "Soccer",
+   "active": false,
+   "defs": [
+    {
+     "key": "g",
+     "abbr": "G",
+     "label": "Goals",
+     "type": "input",
+     "format": "int",
+     "visible": true,
+     "leader": true
+    },
+    {
+     "key": "a",
+     "abbr": "A",
+     "label": "Assists",
+     "type": "input",
+     "format": "int",
+     "visible": true,
+     "leader": true
+    },
+    {
+     "key": "pts",
+     "abbr": "PTS",
+     "label": "Points (2 per goal, 1 per assist)",
+     "type": "formula",
+     "formula": "2 * g + a",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "sh",
+     "abbr": "SH",
+     "label": "Shots",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "sog",
+     "abbr": "SOG",
+     "label": "Shots on goal",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "sogpct",
+     "abbr": "SOG%",
+     "label": "Shots on goal percentage",
+     "type": "formula",
+     "formula": "sog / sh",
+     "format": "pct",
+     "visible": true
+    },
+    {
+     "key": "yc",
+     "abbr": "YC",
+     "label": "Yellow cards",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "rc",
+     "abbr": "RC",
+     "label": "Red cards",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    },
+    {
+     "key": "sv",
+     "abbr": "SV",
+     "label": "Saves (goalkeeper)",
+     "type": "input",
+     "format": "int",
+     "visible": true,
+     "leader": true
+    },
+    {
+     "key": "ga",
+     "abbr": "GA",
+     "label": "Goals against (goalkeeper)",
+     "type": "input",
+     "format": "int",
+     "visible": true
+    }
+   ]
+  }
+ ],
+ "seasons": [
+  {
+   "id": "s_2026_27",
+   "name": "2026-27"
+  }
+ ],
+ "players": [
+  {
+   "id": "p_hannah_yoon",
+   "name": "Hannah Yoon",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_sonia_kline",
+   "name": "Sonia Kline",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_gracielle_yu",
+   "name": "Gracielle Yu",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_yoobin_song",
+   "name": "Yoobin Song",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_rachel_kang",
+   "name": "Rachel Kang",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_vivi_courliss",
+   "name": "Vivi Courliss",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_minji_park",
+   "name": "Minji Park",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_charlotte_kim",
+   "name": "Charlotte Kim",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_rosemary_cheong",
+   "name": "Rosemary Cheong",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_sereno_kido",
+   "name": "Sereno Kido",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_skylar_park",
+   "name": "Skylar Park",
+   "birthYear": null,
+   "photo": null
+  }
+ ],
+ "rosters": [
+  {
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "playerId": "p_hannah_yoon",
+   "number": "7",
+   "order": 0
+  },
+  {
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "playerId": "p_sonia_kline",
+   "number": "14",
+   "order": 1
+  },
+  {
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "playerId": "p_gracielle_yu",
+   "number": "11",
+   "order": 2
+  },
+  {
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "playerId": "p_yoobin_song",
+   "number": "1",
+   "order": 3
+  },
+  {
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "playerId": "p_rachel_kang",
+   "number": "13",
+   "order": 4
+  },
+  {
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "playerId": "p_vivi_courliss",
+   "number": "5",
+   "order": 5
+  },
+  {
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "playerId": "p_minji_park",
+   "number": "2",
+   "order": 6
+  },
+  {
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "playerId": "p_charlotte_kim",
+   "number": "8",
+   "order": 7
+  },
+  {
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "playerId": "p_rosemary_cheong",
+   "number": "9",
+   "order": 8
+  },
+  {
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "playerId": "p_sereno_kido",
+   "number": "6",
+   "order": 9
+  },
+  {
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "playerId": "p_skylar_park",
+   "number": "10",
+   "order": 10
+  }
+ ],
+ "games": [
+  {
+   "id": "g_bb_conf_1",
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2026-11-18",
+   "opponent": "TCIS",
+   "homeAway": "away",
+   "ourScore": 17,
+   "oppScore": 36,
+   "notes": "",
+   "lines": {
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 4,
+      "oreb": 3,
+      "dreb": 1,
+      "pf": 1,
+      "tov": 9,
+      "ast": 1
+     }
+    },
+    "p_sonia_kline": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 6,
+      "fg3m": 0,
+      "fg3a": 2,
+      "dreb": 3,
+      "tov": 2,
+      "ast": 1
+     }
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 15,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 5,
+      "dreb": 5,
+      "tov": 7
+     }
+    },
+    "p_yoobin_song": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 4,
+      "dreb": 1,
+      "pf": 1,
+      "stl": 3,
+      "tov": 3
+     }
+    },
+    "p_rachel_kang": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 2,
+      "ftm": 1,
+      "fta": 3,
+      "oreb": 1,
+      "dreb": 2,
+      "tov": 3
+     }
+    },
+    "p_vivi_courliss": {
+     "s": {
+      "tov": 4
+     }
+    },
+    "p_minji_park": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 7,
+      "dreb": 4,
+      "stl": 2,
+      "tov": 2
+     }
+    },
+    "p_charlotte_kim": {
+     "s": {
+      "dreb": 1,
+      "tov": 2
+     }
+    },
+    "p_rosemary_cheong": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 1,
+      "dreb": 4,
+      "pf": 1,
+      "stl": 1,
+      "tov": 2
+     }
+    },
+    "p_sereno_kido": {
+     "dnp": true,
+     "s": {}
+    },
+    "p_skylar_park": {
+     "dnp": true,
+     "s": {}
+    }
+   }
+  },
+  {
+   "id": "g_bb_conf_2",
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2026-11-20",
+   "opponent": "KKFS",
+   "homeAway": "away",
+   "ourScore": 14,
+   "oppScore": 24,
+   "notes": "",
+   "lines": {
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 4,
+      "fg2a": 14,
+      "ftm": 1,
+      "fta": 8,
+      "oreb": 4,
+      "dreb": 1,
+      "stl": 1,
+      "tov": 6,
+      "ast": 2
+     }
+    },
+    "p_sonia_kline": {
+     "s": {
+      "fg2a": 2,
+      "dreb": 2,
+      "stl": 1,
+      "tov": 6
+     }
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2a": 8,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 4,
+      "dreb": 7,
+      "pf": 1,
+      "stl": 3,
+      "tov": 7
+     }
+    },
+    "p_yoobin_song": {
+     "s": {
+      "fg2a": 2,
+      "ftm": 1,
+      "fta": 0,
+      "dreb": 2,
+      "pf": 3,
+      "stl": 3,
+      "tov": 10,
+      "ast": 1
+     }
+    },
+    "p_rachel_kang": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 4,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 2,
+      "stl": 1,
+      "tov": 5,
+      "ast": 2
+     }
+    },
+    "p_vivi_courliss": {
+     "dnp": true,
+     "s": {}
+    },
+    "p_minji_park": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 3,
+      "dreb": 2,
+      "tov": 3
+     }
+    },
+    "p_charlotte_kim": {
+     "dnp": true,
+     "s": {}
+    },
+    "p_rosemary_cheong": {
+     "s": {
+      "fg2a": 2,
+      "dreb": 1,
+      "stl": 2,
+      "tov": 1
+     }
+    },
+    "p_sereno_kido": {
+     "dnp": true,
+     "s": {}
+    },
+    "p_skylar_park": {
+     "dnp": true,
+     "s": {}
+    }
+   }
+  },
+  {
+   "id": "g_bb_conf_3",
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2026-11-21",
+   "opponent": "DMHS",
+   "homeAway": "home",
+   "ourScore": 21,
+   "oppScore": 25,
+   "notes": "",
+   "lines": {
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 3,
+      "fg2a": 19,
+      "ftm": 1,
+      "fta": 6,
+      "oreb": 10,
+      "dreb": 7,
+      "pf": 2,
+      "stl": 3,
+      "tov": 7,
+      "ast": 2
+     }
+    },
+    "p_sonia_kline": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 2,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 2,
+      "pf": 1,
+      "stl": 1,
+      "tov": 2
+     }
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 3,
+      "fg2a": 19,
+      "ftm": 1,
+      "fta": 11,
+      "oreb": 3,
+      "dreb": 5,
+      "pf": 2,
+      "stl": 4,
+      "tov": 4,
+      "ast": 2
+     }
+    },
+    "p_yoobin_song": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 3,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 3,
+      "pf": 3,
+      "stl": 2,
+      "tov": 5
+     }
+    },
+    "p_rachel_kang": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 5,
+      "ftm": 0,
+      "fta": 4,
+      "oreb": 2,
+      "pf": 1,
+      "tov": 8,
+      "ast": 1
+     }
+    },
+    "p_vivi_courliss": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 1,
+      "oreb": 5,
+      "dreb": 8,
+      "pf": 0,
+      "tov": 4,
+      "ast": 1
+     }
+    },
+    "p_minji_park": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 5,
+      "dreb": 2,
+      "pf": 1,
+      "tov": 6
+     }
+    },
+    "p_charlotte_kim": {
+     "dnp": true,
+     "s": {}
+    },
+    "p_rosemary_cheong": {
+     "s": {
+      "tov": 1
+     }
+    },
+    "p_sereno_kido": {
+     "dnp": true,
+     "s": {}
+    },
+    "p_skylar_park": {
+     "dnp": true,
+     "s": {}
+    }
+   }
+  },
+  {
+   "id": "g_bb_conf_4",
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2026-11-25",
+   "opponent": "CDS",
+   "homeAway": "away",
+   "ourScore": 18,
+   "oppScore": 31,
+   "notes": "",
+   "lines": {
+    "p_hannah_yoon": {
+     "dnp": true,
+     "s": {}
+    },
+    "p_sonia_kline": {
+     "s": {
+      "fg2m": 3,
+      "fg2a": 10,
+      "oreb": 1,
+      "dreb": 5
+     }
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 5,
+      "fg2a": 14,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 8,
+      "dreb": 4
+     }
+    },
+    "p_yoobin_song": {
+     "s": {
+      "fg2a": 10,
+      "oreb": 1,
+      "dreb": 2,
+      "pf": 1,
+      "stl": 2
+     }
+    },
+    "p_rachel_kang": {
+     "s": {
+      "fg2a": 3,
+      "ftm": 0,
+      "fta": 4,
+      "oreb": 2,
+      "dreb": 1,
+      "pf": 1,
+      "stl": 5
+     }
+    },
+    "p_vivi_courliss": {
+     "s": {
+      "fg2a": 4,
+      "oreb": 3,
+      "dreb": 7,
+      "stl": 1
+     }
+    },
+    "p_minji_park": {
+     "s": {
+      "fg2a": 7,
+      "oreb": 1,
+      "dreb": 1,
+      "stl": 1
+     }
+    },
+    "p_charlotte_kim": {
+     "s": {
+      "fg2a": 1
+     }
+    },
+    "p_rosemary_cheong": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 6,
+      "oreb": 5,
+      "dreb": 2,
+      "pf": 2,
+      "stl": 3
+     }
+    },
+    "p_sereno_kido": {
+     "s": {
+      "pf": 1
+     }
+    },
+    "p_skylar_park": {
+     "dnp": true,
+     "s": {}
+    }
+   }
+  }
+ ]
+}
