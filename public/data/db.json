@@ -1547,6 +1547,104 @@
      "dnp": false
     }
    }
+  },
+  {
+   "id": "g_pdb6kq8",
+   "seasonId": "s_0x1tzwh",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2025-12-05",
+   "opponent": "HHS",
+   "homeAway": "home",
+   "ourScore": 33,
+   "oppScore": 39,
+   "notes": "",
+   "lines": {
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 4,
+      "fg2a": 12,
+      "fg3m": 2,
+      "fg3a": 8,
+      "ftm": 10,
+      "fta": 12,
+      "oreb": 3,
+      "dreb": 6,
+      "pf": 3,
+      "stl": 6,
+      "tov": 10,
+      "ast": 2
+     },
+     "dnp": false
+    },
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 16,
+      "ftm": 3,
+      "fta": 4,
+      "oreb": 1,
+      "pf": 2,
+      "stl": 3,
+      "tov": 2,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 7,
+      "ftm": 0,
+      "oreb": 1,
+      "dreb": 1,
+      "pf": 1,
+      "tov": 7
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 4,
+      "ftm": 0,
+      "fta": 1,
+      "oreb": 3,
+      "dreb": 7,
+      "pf": 4,
+      "stl": 1,
+      "tov": 5,
+      "ast": 2
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 3,
+      "ftm": 0,
+      "fta": 6,
+      "oreb": 1,
+      "dreb": 2,
+      "pf": 3,
+      "stl": 1,
+      "tov": 1
+     },
+     "dnp": false
+    },
+    "p_skylar_park": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 0,
+      "dreb": 1,
+      "pf": 1,
+      "stl": 0,
+      "tov": 2,
+      "ast": 0
+     },
+     "dnp": false
+    }
+   }
   }
  ]
 }
