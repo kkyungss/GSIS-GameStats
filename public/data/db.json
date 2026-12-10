@@ -2267,13 +2267,109 @@
    "seasonId": "s_0x1tzwh",
    "sportId": "basketball",
    "type": "tournament",
-   "date": "2026-12-10",
-   "opponent": "",
-   "homeAway": "home",
-   "ourScore": "",
-   "oppScore": "",
+   "date": "2026-01-16",
+   "opponent": "HHS",
+   "homeAway": "neutral",
+   "ourScore": 21,
+   "oppScore": 48,
    "notes": "",
-   "lines": {}
+   "lines": {
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 7,
+      "fg3m": 1,
+      "fg3a": 7,
+      "ftm": 2,
+      "fta": 4,
+      "oreb": 1,
+      "dreb": 5,
+      "pf": 3,
+      "stl": 10,
+      "tov": 2,
+      "ast": 3
+     },
+     "dnp": false
+    },
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 3,
+      "fg2a": 15,
+      "fg3m": 0,
+      "fg3a": 3,
+      "ftm": 3,
+      "fta": 5,
+      "oreb": 1,
+      "dreb": 2,
+      "pf": 3,
+      "stl": 3,
+      "tov": 10,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 5,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 1,
+      "fta": 3,
+      "oreb": 2,
+      "dreb": 2,
+      "pf": 2,
+      "stl": 1,
+      "tov": 6
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 4,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 3,
+      "dreb": 4,
+      "pf": 0,
+      "stl": 0,
+      "tov": 8
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 10,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 7,
+      "dreb": 5,
+      "pf": 1,
+      "stl": 2,
+      "tov": 3,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_skylar_park": {
+     "s": {
+      "dreb": 1
+     },
+     "dnp": false
+    },
+    "p_yoobin_song": {
+     "s": {
+      "tov": 2
+     },
+     "dnp": false
+    }
+   }
   }
  ]
 }
