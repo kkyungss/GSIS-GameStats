@@ -3082,6 +3082,474 @@
      "dnp": false
     }
    }
+  },
+  {
+   "id": "g_lme7o70",
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2024-12-06",
+   "opponent": "SFS",
+   "homeAway": "away",
+   "ourScore": 18,
+   "oppScore": 48,
+   "notes": "",
+   "lines": {
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 5,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 3,
+      "fta": 4,
+      "oreb": 1,
+      "dreb": 1,
+      "pf": 1,
+      "stl": 2,
+      "tov": 7
+     },
+     "dnp": false
+    },
+    "p_rdq8rk2": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 1,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 1,
+      "pf": 0,
+      "stl": 2,
+      "tov": 5
+     },
+     "dnp": false
+    },
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 8,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 2,
+      "fta": 6,
+      "oreb": 3,
+      "dreb": 3,
+      "pf": 2,
+      "stl": 4,
+      "tov": 13,
+      "ast": 3,
+      "blk": 1
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 2,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 5,
+      "pf": 1,
+      "stl": 1,
+      "tov": 7
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 4,
+      "fg3m": 1,
+      "fg3a": 1,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 5,
+      "pf": 3,
+      "stl": 4,
+      "tov": 9,
+      "ast": 1,
+      "blk": 1
+     },
+     "dnp": false
+    },
+    "p_5cv4aie": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 3,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 6,
+      "pf": 5,
+      "stl": 1,
+      "tov": 3,
+      "ast": 1,
+      "blk": 1
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "dreb": 2,
+      "pf": 1,
+      "stl": 1,
+      "tov": 2
+     },
+     "dnp": false
+    },
+    "p_4bqsrvu": {
+     "s": {
+      "dreb": 1
+     },
+     "dnp": false
+    }
+   }
+  },
+  {
+   "id": "g_79w0v16",
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2024-12-07",
+   "opponent": "CI",
+   "homeAway": "home",
+   "ourScore": 36,
+   "oppScore": 33,
+   "notes": "",
+   "lines": {
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 4,
+      "fg2a": 19,
+      "ftm": 2,
+      "fta": 6,
+      "oreb": 4,
+      "dreb": 4,
+      "pf": 3,
+      "stl": 2,
+      "tov": 6
+     },
+     "dnp": false
+    },
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 3,
+      "fg2a": 14,
+      "ftm": 2,
+      "fta": 4,
+      "oreb": 5,
+      "dreb": 2,
+      "stl": 10,
+      "tov": 9,
+      "ast": 4
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 4,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 3,
+      "fta": 8,
+      "oreb": 8,
+      "dreb": 5,
+      "pf": 1,
+      "stl": 2,
+      "tov": 3,
+      "ast": 2,
+      "blk": 1
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 5,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 5,
+      "pf": 0,
+      "stl": 0,
+      "tov": 5,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_5cv4aie": {
+     "s": {
+      "fg2m": 6,
+      "fg2a": 18,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 1,
+      "fta": 7,
+      "oreb": 16,
+      "dreb": 12,
+      "pf": 2,
+      "stl": 2,
+      "tov": 5,
+      "ast": 1,
+      "blk": 3
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "oreb": 1,
+      "dreb": 3,
+      "pf": 0,
+      "stl": 0,
+      "tov": 3
+     },
+     "dnp": false
+    }
+   }
+  },
+  {
+   "id": "g_yzo4pk3",
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2024-12-09",
+   "opponent": "CI",
+   "homeAway": "away",
+   "ourScore": 36,
+   "oppScore": 35,
+   "notes": "",
+   "lines": {
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 3,
+      "fg2a": 11,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 1,
+      "fta": 13,
+      "oreb": 2,
+      "dreb": 1,
+      "pf": 2,
+      "stl": 5,
+      "tov": 6,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_rdq8rk2": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 1,
+      "tov": 2
+     },
+     "dnp": false
+    },
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 6,
+      "fg2a": 13,
+      "fg3m": 0,
+      "fg3a": 1,
+      "fta": 8,
+      "ftm": 4,
+      "oreb": 1,
+      "dreb": 5,
+      "pf": 4,
+      "stl": 12,
+      "tov": 14,
+      "ast": 5,
+      "blk": 2
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 2,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 5,
+      "pf": 1,
+      "stl": 2,
+      "tov": 3,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 5,
+      "fg3m": 0,
+      "fg3a": 2,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 3,
+      "dreb": 9,
+      "pf": 4,
+      "stl": 2,
+      "tov": 4,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_5cv4aie": {
+     "s": {
+      "fg2m": 3,
+      "fg2a": 5,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 2,
+      "fta": 6,
+      "oreb": 1,
+      "dreb": 4,
+      "pf": 5,
+      "stl": 3,
+      "tov": 5,
+      "ast": 1,
+      "blk": 2
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 1,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 1,
+      "pf": 3,
+      "stl": 1,
+      "tov": 1,
+      "ast": 0,
+      "blk": 1
+     },
+     "dnp": false
+    }
+   }
+  },
+  {
+   "id": "g_frnqrlc",
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2024-12-11",
+   "opponent": "HHS",
+   "homeAway": "home",
+   "ourScore": 34,
+   "oppScore": 38,
+   "notes": "",
+   "lines": {
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 5,
+      "fg2a": 21,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 1,
+      "pf": 2,
+      "stl": 4,
+      "tov": 6,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 5,
+      "fg3m": 2,
+      "fg3a": 6,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 4,
+      "pf": 1,
+      "stl": 7,
+      "tov": 10,
+      "ast": 6,
+      "blk": 1
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "oreb": 1,
+      "dreb": 3,
+      "pf": 0,
+      "stl": 1,
+      "tov": 2
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 12,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 7,
+      "pf": 1,
+      "stl": 1,
+      "tov": 4,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_5cv4aie": {
+     "s": {
+      "fg2m": 6,
+      "fg2a": 18,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 2,
+      "fta": 6,
+      "oreb": 10,
+      "dreb": 7,
+      "pf": 3,
+      "stl": 1,
+      "tov": 5,
+      "ast": 3,
+      "blk": 1
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "oreb": 1,
+      "dreb": 0,
+      "pf": 0,
+      "stl": 0,
+      "tov": 1,
+      "ast": 0
+     },
+     "dnp": false
+    }
+   }
   }
  ]
 }
