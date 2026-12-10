@@ -172,6 +172,15 @@
      "leader": true
     },
     {
+     "key": "blk",
+     "abbr": "Blocks",
+     "label": "Blocks",
+     "type": "input",
+     "format": "int",
+     "visible": true,
+     "leader": false
+    },
+    {
      "key": "pts",
      "abbr": "PTS",
      "label": "Total points",
@@ -180,15 +189,6 @@
      "format": "int",
      "visible": true,
      "leader": true
-    },
-    {
-     "key": "blk",
-     "abbr": "Blocks",
-     "label": "Blocks",
-     "type": "input",
-     "format": "int",
-     "visible": true,
-     "leader": false
     }
    ]
   },
