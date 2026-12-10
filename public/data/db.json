@@ -483,6 +483,12 @@
    "name": "Summer Chilson",
    "birthYear": null,
    "photo": null
+  },
+  {
+   "id": "p_s1hrx0t",
+   "name": "Lauren Suh",
+   "birthYear": null,
+   "photo": null
   }
  ],
  "rosters": [
@@ -567,43 +573,64 @@
    "seasonId": "s_0x1tzwh",
    "sportId": "basketball",
    "playerId": "p_hannah_yoon",
-   "number": "",
-   "order": 0
-  },
-  {
-   "seasonId": "s_0x1tzwh",
-   "sportId": "basketball",
-   "playerId": "p_gracielle_yu",
-   "number": "",
-   "order": 1
-  },
-  {
-   "seasonId": "s_0x1tzwh",
-   "sportId": "basketball",
-   "playerId": "p_skylar_park",
-   "number": "",
+   "number": "7",
    "order": 2
   },
   {
    "seasonId": "s_0x1tzwh",
    "sportId": "basketball",
-   "playerId": "p_yoobin_song",
-   "number": "",
-   "order": 3
-  },
-  {
-   "seasonId": "s_0x1tzwh",
-   "sportId": "basketball",
-   "playerId": "p_sonia_kline",
-   "number": "",
+   "playerId": "p_gracielle_yu",
+   "number": "11",
    "order": 4
   },
   {
    "seasonId": "s_0x1tzwh",
    "sportId": "basketball",
-   "playerId": "p_rachel_kang",
-   "number": "",
+   "playerId": "p_skylar_park",
+   "number": "10",
    "order": 5
+  },
+  {
+   "seasonId": "s_0x1tzwh",
+   "sportId": "basketball",
+   "playerId": "p_yoobin_song",
+   "number": "0",
+   "order": 8
+  },
+  {
+   "seasonId": "s_0x1tzwh",
+   "sportId": "basketball",
+   "playerId": "p_sonia_kline",
+   "number": "14",
+   "order": 7
+  },
+  {
+   "seasonId": "s_0x1tzwh",
+   "sportId": "basketball",
+   "playerId": "p_rachel_kang",
+   "number": "13",
+   "order": 6
+  },
+  {
+   "seasonId": "s_0x1tzwh",
+   "sportId": "basketball",
+   "playerId": "p_s1hrx0t",
+   "number": "9",
+   "order": 3
+  },
+  {
+   "seasonId": "s_0x1tzwh",
+   "sportId": "basketball",
+   "playerId": "p_6fthxjs",
+   "number": "3",
+   "order": 1
+  },
+  {
+   "seasonId": "s_0x1tzwh",
+   "sportId": "basketball",
+   "playerId": "p_lgiuibf",
+   "number": "1",
+   "order": 0
   }
  ],
  "games": [
