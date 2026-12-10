@@ -1383,7 +1383,17 @@
    "lines": {
     "p_6fthxjs": {
      "s": {
-      "fg2m": 0
+      "fg2m": 2,
+      "fg2a": 9,
+      "fg3m": 3,
+      "fg3a": 6,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 1,
+      "stl": 6,
+      "tov": 4,
+      "ast": 4
      },
      "dnp": false
     }
