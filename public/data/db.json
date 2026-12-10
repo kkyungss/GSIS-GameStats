@@ -4057,6 +4057,248 @@
      "dnp": false
     }
    }
+  },
+  {
+   "id": "g_v2obkxa",
+   "seasonId": "s_560sjhx",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2023-11-24",
+   "opponent": "SFS",
+   "homeAway": "away",
+   "ourScore": 12,
+   "oppScore": 41,
+   "notes": "",
+   "lines": {
+    "p_rdq8rk2": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 1,
+      "fg3m": 0,
+      "dreb": 1,
+      "pf": 0,
+      "stl": 0,
+      "tov": 12,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 3,
+      "fg3m": 0,
+      "fg3a": 3,
+      "pf": 2,
+      "stl": 4,
+      "tov": 9
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "dreb": 8,
+      "pf": 0,
+      "stl": 1,
+      "tov": 2,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_0wh5gec": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 6,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 7,
+      "pf": 0,
+      "stl": 0,
+      "tov": 5,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_6fthxjs": {
+     "s": {
+      "blk": 1,
+      "fg2m": 0,
+      "fg2a": 1,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 8,
+      "pf": 3,
+      "stl": 3,
+      "tov": 9
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 4,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 1,
+      "pf": 1,
+      "stl": 1,
+      "tov": 0
+     },
+     "dnp": false
+    },
+    "p_fcflzrm": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 10,
+      "fg3m": 0,
+      "fg3a": 3,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 2,
+      "stl": 4,
+      "tov": 4,
+      "blk": 1
+     },
+     "dnp": false
+    }
+   }
+  },
+  {
+   "id": "g_xq4lqmo",
+   "seasonId": "s_560sjhx",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2023-11-30",
+   "opponent": "HHS",
+   "homeAway": "away",
+   "ourScore": 17,
+   "oppScore": 57,
+   "notes": "",
+   "lines": {
+    "p_rdq8rk2": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 8,
+      "fg3m": 0,
+      "fg3a": 3,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "pf": 1,
+      "stl": 1,
+      "tov": 11,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg3m": 0
+     },
+     "dnp": false
+    },
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 12,
+      "fg3m": 1,
+      "fg3a": 6,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 1,
+      "pf": 0,
+      "stl": 1,
+      "tov": 3,
+      "ast": 0
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 3,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 6,
+      "stl": 1,
+      "tov": 2,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_0wh5gec": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 2,
+      "dreb": 6,
+      "pf": 1,
+      "stl": 1,
+      "tov": 10,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_6fthxjs": {
+     "s": {
+      "dreb": 7,
+      "pf": 1,
+      "stl": 2,
+      "tov": 3,
+      "ast": 0,
+      "fg2m": 2,
+      "fg2a": 8,
+      "fg3m": 1,
+      "fg3a": 6,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "blk": 2
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 4,
+      "fg3m": 0,
+      "oreb": 5,
+      "dreb": 2,
+      "pf": 0,
+      "stl": 2,
+      "tov": 2
+     },
+     "dnp": false
+    },
+    "p_fcflzrm": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 8,
+      "fg3m": 1,
+      "fg3a": 2,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 1,
+      "pf": 0,
+      "stl": 0,
+      "tov": 4,
+      "ast": 1
+     },
+     "dnp": false
+    }
+   }
   }
  ]
 }
