@@ -2826,7 +2826,262 @@
    "ourScore": 35,
    "oppScore": 33,
    "notes": "",
-   "lines": {}
+   "lines": {
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 8,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 0,
+      "pf": 5,
+      "stl": 3,
+      "tov": 5
+     },
+     "dnp": false
+    },
+    "p_rdq8rk2": {
+     "s": {
+      "dreb": 1,
+      "pf": 2,
+      "stl": 0,
+      "tov": 1,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_6fthxjs": {
+     "s": {
+      "blk": 1,
+      "fg2m": 3,
+      "fg2a": 8,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 1,
+      "fta": 3,
+      "oreb": 4,
+      "dreb": 2,
+      "pf": 2,
+      "stl": 5,
+      "tov": 4,
+      "ast": 5
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 14,
+      "fg3m": 0,
+      "fg3a": 4,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 5,
+      "pf": 1,
+      "stl": 2,
+      "tov": 5
+     },
+     "dnp": false
+    },
+    "p_5cv4aie": {
+     "s": {
+      "fg2m": 4,
+      "fg2a": 8,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 11,
+      "dreb": 7,
+      "pf": 2,
+      "stl": 2,
+      "tov": 6,
+      "ast": 3
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "dreb": 1,
+      "pf": 1,
+      "stl": 1,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_u6qhan8": {
+     "s": {
+      "fg2m": 9,
+      "fg2a": 26,
+      "fg3m": 0,
+      "fg3a": 6,
+      "ftm": 0,
+      "fta": 1,
+      "oreb": 7,
+      "dreb": 13,
+      "pf": 3,
+      "stl": 3,
+      "tov": 3,
+      "ast": 1,
+      "blk": 12
+     },
+     "dnp": false
+    }
+   }
+  },
+  {
+   "id": "g_yzho3ze",
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2024-11-30",
+   "opponent": "SFS",
+   "homeAway": "home",
+   "ourScore": 21,
+   "oppScore": 50,
+   "notes": "",
+   "lines": {
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 6,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 1,
+      "fta": 3,
+      "oreb": 1,
+      "dreb": 3,
+      "pf": 0,
+      "stl": 3,
+      "tov": 4,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_rdq8rk2": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 1,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 0,
+      "pf": 0,
+      "stl": 1,
+      "tov": 3,
+      "ast": 0,
+      "blk": 0
+     },
+     "dnp": false
+    },
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 10,
+      "fg3m": 1,
+      "fg3a": 6,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 0,
+      "pf": 1,
+      "stl": 1,
+      "tov": 11,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_m0qhosc": {
+     "s": {
+      "dreb": 1,
+      "pf": 0,
+      "stl": 0,
+      "tov": 1,
+      "ast": 0
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 2,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "pf": 1,
+      "stl": 1,
+      "tov": 1
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 3,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 2,
+      "pf": 1,
+      "stl": 2,
+      "tov": 7,
+      "ast": 2
+     },
+     "dnp": false
+    },
+    "p_5cv4aie": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 2,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 1,
+      "fta": 4,
+      "oreb": 6,
+      "dreb": 5,
+      "pf": 0,
+      "stl": 1,
+      "tov": 3,
+      "ast": 1,
+      "blk": 0
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "dreb": 2
+     },
+     "dnp": false
+    },
+    "p_u6qhan8": {
+     "s": {
+      "fg2m": 5,
+      "fg2a": 19,
+      "fg3m": 0,
+      "fg3a": 4,
+      "ftm": 0,
+      "fta": 1,
+      "oreb": 3,
+      "dreb": 8,
+      "pf": 1,
+      "stl": 1,
+      "tov": 1,
+      "blk": 3
+     },
+     "dnp": false
+    }
+   }
   }
  ]
 }
