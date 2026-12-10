@@ -143,3 +143,6 @@ code { background: var(--purple-soft); padding: 1px 5px; border-radius: 4px; fon
   h1 { font-size: 1.3rem; }
   .profile { flex-direction: column; align-items: flex-start; }
 }
+.badge.venue-home { background: #e6f2ea; color: var(--win); }
+.badge.venue-away { background: var(--purple); color: #fff; }
+.badge.venue-neutral { background: #eee; color: var(--muted); }

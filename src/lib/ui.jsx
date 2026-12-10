@@ -107,3 +107,8 @@ export function Loading({ error }) {
 export function PlayerLink({ player, query = '' }) {
   return <Link to={`/player/${player.id}${query}`}>{player.name}</Link>;
 }
+
+export function VenueBadge({ homeAway }) {
+  const v = homeAway || 'home';
+  return <span className={`badge venue-${v}`}>{{ home: 'Home', away: 'Away', neutral: 'Neutral' }[v]}</span>;
+}

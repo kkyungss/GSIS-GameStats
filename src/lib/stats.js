@@ -122,3 +122,16 @@ export function formatDate(d) {
   if (Number.isNaN(dt.getTime())) return d;
   return dt.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
 }
+
+export const VENUE_LABEL = { home: 'Home', away: 'Away', neutral: 'Neutral' };
+
+// "@ CDS" for away games, "vs CDS" otherwise.
+export const matchup = (g) => `${g.homeAway === 'away' ? '@' : 'vs'} ${g.opponent || 'TBD'}`;
+
+// Reads "@ CDS" / "vs CDS" typed into the opponent box: returns the plain name and the venue it implies.
+export function parseOpponent(text) {
+  // "vs" only counts when a space or dot follows it, so a school called "Vsomething" is left alone.
+  const m = String(text).match(/^\s*(@|vs\.|vs(?=\s))\s*(.*)$/i);
+  if (!m) return { opponent: text, homeAway: null };
+  return { opponent: m[2], homeAway: m[1] === '@' ? 'away' : 'home' };
+}

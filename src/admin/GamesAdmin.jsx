@@ -1,7 +1,7 @@
 import { Link, Route, Routes, useNavigate, useParams } from 'react-router-dom';
 import { useAdmin } from './Admin.jsx';
-import { useFilters, FilterBar, TypeBadge } from '../lib/ui.jsx';
-import { filterGames, roster, lineValues, teamTotals, formatValue, inputDefs, visibleDefs, played, gameResult, formatDate } from '../lib/stats.js';
+import { useFilters, FilterBar, TypeBadge, VenueBadge, Seg } from '../lib/ui.jsx';
+import { filterGames, roster, lineValues, teamTotals, formatValue, inputDefs, visibleDefs, played, gameResult, formatDate, matchup, parseOpponent } from '../lib/stats.js';
 import { newId } from '../lib/defaults.js';
 
 function GameList() {
@@ -31,13 +31,14 @@ function GameList() {
       {games.length ? (
         <div className="table-wrap">
           <table className="stats">
-            <thead><tr><th className="l">Date</th><th className="l">Type</th><th className="l name">Opponent</th><th>Score</th><th>Players</th><th /></tr></thead>
+            <thead><tr><th className="l">Date</th><th className="l">Type</th><th className="l">Home / Away</th><th className="l name">Opponent</th><th>Score</th><th>Players</th><th /></tr></thead>
             <tbody>
               {games.map((g) => (
                 <tr key={g.id}>
                   <td className="l">{formatDate(g.date)}</td>
                   <td className="l"><TypeBadge type={g.type} /></td>
-                  <td className="l name">{g.homeAway === 'away' ? '@ ' : 'vs '}{g.opponent || <i className="muted">no opponent</i>}</td>
+                  <td className="l"><VenueBadge homeAway={g.homeAway} /></td>
+                  <td className="l name">{g.opponent ? matchup(g) : <i className="muted">no opponent</i>}</td>
                   <td><span className={`res ${gameResult(g) || ''}`}>{gameResult(g) ? `${gameResult(g)} ${g.ourScore}-${g.oppScore}` : '–'}</span></td>
                   <td>{Object.values(g.lines || {}).filter(played).length}</td>
                   <td><Link className="btn small" to={`/admin/games/${g.id}${f.query}`}>Edit</Link></td>
@@ -65,6 +66,11 @@ function GameEditor() {
 
   const edit = (mut) => update((d) => mut(d.games.find((x) => x.id === id)));
   const setField = (k) => (e) => edit((gg) => { gg[k] = e.target.value; });
+  // Typing "@ CDS" sets Away and keeps just "CDS"; "vs CDS" sets Home.
+  const setOpponent = (e) => {
+    const { opponent, homeAway } = parseOpponent(e.target.value);
+    edit((gg) => { gg.opponent = opponent; if (homeAway) gg.homeAway = homeAway; });
+  };
   const setScore = (k) => (e) => edit((gg) => { gg[k] = e.target.value === '' ? '' : Number(e.target.value); });
   const setPlayed = (pid, on) => edit((gg) => {
     gg.lines = gg.lines || {};
@@ -99,6 +105,11 @@ function GameEditor() {
   return (
     <>
       <p className="small"><Link to={back}>← All games</Link></p>
+      <div className="row" style={{ marginBottom: 10 }}>
+        <h1 style={{ margin: 0 }}>{matchup(g)}</h1>
+        <VenueBadge homeAway={g.homeAway} />
+        <TypeBadge type={g.type} />
+      </div>
       <div className="card">
         <div className="form-grid">
           <label>Date<input type="date" value={g.date || ''} onChange={setField('date')} /></label>
@@ -108,13 +119,10 @@ function GameEditor() {
               <option value="tournament">Tournament</option>
             </select>
           </label>
-          <label>Opponent<input type="text" value={g.opponent} onChange={setField('opponent')} placeholder="e.g. TCIS" /></label>
+          <label>Opponent<input type="text" value={g.opponent} onChange={setOpponent} placeholder="e.g. TCIS or @ TCIS" /></label>
           <label>Home / away
-            <select value={g.homeAway} onChange={setField('homeAway')}>
-              <option value="home">Home (vs)</option>
-              <option value="away">Away (@)</option>
-              <option value="neutral">Neutral</option>
-            </select>
+            <Seg value={g.homeAway || 'home'} onChange={(v) => edit((gg) => { gg.homeAway = v; })}
+              options={[['home', 'Home (vs)'], ['away', 'Away (@)'], ['neutral', 'Neutral']]} />
           </label>
           <label>Our score<input type="number" min="0" value={g.ourScore} onChange={setScore('ourScore')} /></label>
           <label>Opponent score<input type="number" min="0" value={g.oppScore} onChange={setScore('oppScore')} /></label>
