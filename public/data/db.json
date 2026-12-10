@@ -3688,6 +3688,290 @@
      "dnp": false
     }
    }
+  },
+  {
+   "id": "g_36eraau",
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2025-01-10",
+   "opponent": "DMHS",
+   "homeAway": "away",
+   "ourScore": 48,
+   "oppScore": 7,
+   "notes": "",
+   "lines": {
+    "p_rdq8rk2": {
+     "s": {
+      "fg2m": 0
+     },
+     "dnp": false
+    },
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 7,
+      "fg2a": 19,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 3,
+      "oreb": 0,
+      "dreb": 1,
+      "pf": 1,
+      "stl": 6,
+      "tov": 2
+     },
+     "dnp": false
+    },
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 4,
+      "fg2a": 8,
+      "fg3m": 1,
+      "fg3a": 3,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 1,
+      "pf": 2,
+      "stl": 10,
+      "tov": 3,
+      "ast": 2
+     },
+     "dnp": false
+    },
+    "p_m0qhosc": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 2,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 1,
+      "pf": 1,
+      "stl": 5,
+      "tov": 1
+     },
+     "dnp": false
+    },
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 4,
+      "dreb": 2,
+      "pf": 1,
+      "stl": 1,
+      "tov": 2,
+      "ast": 2,
+      "fg2a": 1
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 6,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 0,
+      "pf": 0,
+      "stl": 6,
+      "tov": 0,
+      "ast": 1,
+      "blk": 1
+     },
+     "dnp": false
+    },
+    "p_5cv4aie": {
+     "s": {
+      "fg2m": 4,
+      "fg2a": 9,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 10,
+      "dreb": 7,
+      "pf": 2,
+      "stl": 1,
+      "tov": 2,
+      "ast": 6,
+      "blk": 1
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 2,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 1,
+      "pf": 0,
+      "stl": 0,
+      "tov": 2,
+      "ast": 1,
+      "blk": 0
+     },
+     "dnp": false
+    },
+    "p_4bqsrvu": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 3,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "pf": 0,
+      "stl": 0,
+      "tov": 1
+     },
+     "dnp": false
+    },
+    "p_u6qhan8": {
+     "s": {
+      "fg2m": 3,
+      "fg2a": 4,
+      "fg3m": 0,
+      "fg3a": 2,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 2,
+      "dreb": 0,
+      "pf": 0,
+      "stl": 6,
+      "tov": 0,
+      "ast": 1,
+      "blk": 1
+     },
+     "dnp": false
+    }
+   }
+  },
+  {
+   "id": "g_bbipodx",
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2025-01-15",
+   "opponent": "SIS",
+   "homeAway": "home",
+   "ourScore": 51,
+   "oppScore": 30,
+   "notes": "",
+   "lines": {
+    "p_lgiuibf": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 8,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 1,
+      "fta": 4,
+      "oreb": 2,
+      "dreb": 1,
+      "pf": 4,
+      "stl": 1,
+      "tov": 3,
+      "ast": 2
+     },
+     "dnp": false
+    },
+    "p_6fthxjs": {
+     "s": {
+      "fg2m": 3,
+      "fg2a": 8,
+      "fg3m": 0,
+      "fg3a": 5,
+      "ftm": 13,
+      "fta": 20,
+      "oreb": 1,
+      "dreb": 4,
+      "pf": 3,
+      "stl": 3,
+      "tov": 6,
+      "ast": 6
+     },
+     "dnp": false
+    },
+    "p_s1hrx0t": {
+     "s": {
+      "fg2m": 3,
+      "fg2a": 8,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 3,
+      "pf": 1,
+      "stl": 0,
+      "tov": 1,
+      "ast": 3,
+      "blk": 0
+     },
+     "dnp": false
+    },
+    "p_5cv4aie": {
+     "s": {
+      "fg2m": 3,
+      "fg2a": 5,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ftm": 1,
+      "fta": 1,
+      "oreb": 3,
+      "dreb": 5,
+      "pf": 3,
+      "stl": 4,
+      "tov": 6,
+      "ast": 3,
+      "blk": 1
+     },
+     "dnp": false
+    },
+    "p_4bqsrvu": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 1,
+      "fg3m": 0
+     },
+     "dnp": false
+    },
+    "p_u6qhan8": {
+     "s": {
+      "fg2m": 7,
+      "fg2a": 14,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ftm": 4,
+      "fta": 6,
+      "oreb": 3,
+      "dreb": 19,
+      "pf": 4,
+      "stl": 6,
+      "tov": 1,
+      "ast": 1,
+      "blk": 6
+     },
+     "dnp": false
+    }
+   }
   }
  ]
 }
