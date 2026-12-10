@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useState } from 'react';
+import { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { NavLink, Navigate, Route, Routes } from 'react-router-dom';
 import { loadSettings, saveSettings, fetchDb, saveDb, verifyAccess } from '../lib/github.js';
 import { validateDefs } from '../lib/formula.js';
@@ -17,6 +17,14 @@ export default function Admin() {
   const [busy, setBusy] = useState('');
   const [msg, setMsg] = useState(null); // { kind: 'error' | 'notice', text }
   const [photoPreviews, setPhotoPreviews] = useState({});
+  const autoTried = useRef(false);
+
+  // A token saved in this browser connects straight away, so admins only paste it once per device.
+  useEffect(() => {
+    if (autoTried.current) return;
+    autoTried.current = true;
+    if (settings.token && settings.owner && settings.repo) connect(settings, true);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     const warn = (e) => { if (state.dirty) { e.preventDefault(); e.returnValue = ''; } };
@@ -24,7 +32,7 @@ export default function Admin() {
     return () => window.removeEventListener('beforeunload', warn);
   }, [state.dirty]);
 
-  async function connect(next = settings) {
+  async function connect(next = settings, auto = false) {
     setBusy('Connecting…'); setMsg(null);
     try {
       await verifyAccess(next);
@@ -33,7 +41,10 @@ export default function Admin() {
       setSettings(next);
       setState({ db, sha, dirty: false, mode: 'github' });
     } catch (e) {
-      setMsg({ kind: 'error', text: e.message });
+      const text = auto && e.status === 401
+        ? 'Your saved token no longer works (it may have expired). Paste a new token to continue.'
+        : e.message;
+      setMsg({ kind: 'error', text });
     } finally { setBusy(''); }
   }
 
@@ -81,6 +92,10 @@ export default function Admin() {
     mutate(db);
     return { ...s, db, dirty: true };
   });
+
+  if (!state.db && busy && settings.token && !msg) {
+    return (<><h1>Admin</h1><p className="muted">Connecting with the token saved in this browser…</p></>);
+  }
 
   if (!state.db) {
     return (
