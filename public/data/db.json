@@ -403,6 +403,10 @@
   {
    "id": "s_0x1tzwh",
    "name": "2025-26"
+  },
+  {
+   "id": "s_fft7yrk",
+   "name": "2024-25"
   }
  ],
  "players": [
@@ -487,6 +491,36 @@
   {
    "id": "p_s1hrx0t",
    "name": "Lauren Suh",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_rdq8rk2",
+   "name": "Jessie Huang",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_m0qhosc",
+   "name": "Freyja Thomas",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_5cv4aie",
+   "name": "Kate Galkina",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_4bqsrvu",
+   "name": "Hinata Okamoto",
+   "birthYear": null,
+   "photo": null
+  },
+  {
+   "id": "p_u6qhan8",
+   "name": "Petra Thomas",
    "birthYear": null,
    "photo": null
   }
@@ -631,6 +665,76 @@
    "playerId": "p_lgiuibf",
    "number": "1",
    "order": 1
+  },
+  {
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "playerId": "p_lgiuibf",
+   "number": "",
+   "order": 0
+  },
+  {
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "playerId": "p_rdq8rk2",
+   "number": "",
+   "order": 1
+  },
+  {
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "playerId": "p_6fthxjs",
+   "number": "",
+   "order": 2
+  },
+  {
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "playerId": "p_m0qhosc",
+   "number": "",
+   "order": 3
+  },
+  {
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "playerId": "p_hannah_yoon",
+   "number": "",
+   "order": 4
+  },
+  {
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "playerId": "p_s1hrx0t",
+   "number": "",
+   "order": 5
+  },
+  {
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "playerId": "p_5cv4aie",
+   "number": "",
+   "order": 6
+  },
+  {
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "playerId": "p_gracielle_yu",
+   "number": "",
+   "order": 7
+  },
+  {
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "playerId": "p_4bqsrvu",
+   "number": "",
+   "order": 8
+  },
+  {
+   "seasonId": "s_fft7yrk",
+   "sportId": "basketball",
+   "playerId": "p_u6qhan8",
+   "number": "",
+   "order": 9
   }
  ],
  "games": [
