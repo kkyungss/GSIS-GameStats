@@ -5962,7 +5962,9 @@
       "fg2a": 7,
       "oreb": 10,
       "dreb": 4,
-      "tov": 2
+      "tov": 2,
+      "ftm": 0,
+      "fta": 2
      },
      "dnp": false
     },
@@ -5985,7 +5987,9 @@
       "dreb": 1,
       "oreb": 4,
       "tov": 5,
-      "pf": 4
+      "pf": 4,
+      "ftm": 0,
+      "fta": 6
      },
      "dnp": false
     }
