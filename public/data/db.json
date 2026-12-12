@@ -5885,6 +5885,111 @@
      "dnp": false
     }
    }
+  },
+  {
+   "id": "g_48qfwwi",
+   "seasonId": "s_2026_27",
+   "sportId": "basketball",
+   "type": "conference",
+   "date": "2026-12-12",
+   "opponent": "KKFS",
+   "homeAway": "home",
+   "ourScore": 14,
+   "oppScore": 18,
+   "notes": "",
+   "lines": {
+    "p_hannah_yoon": {
+     "s": {
+      "fg2m": 1,
+      "fg3m": 0,
+      "fg3a": 1,
+      "fg2a": 9,
+      "ftm": 0,
+      "fta": 10,
+      "oreb": 7,
+      "dreb": 2,
+      "pf": 4,
+      "stl": 7,
+      "tov": 8,
+      "ast": 1
+     },
+     "dnp": false
+    },
+    "p_sonia_kline": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 1,
+      "oreb": 1,
+      "tov": 1
+     },
+     "dnp": false
+    },
+    "p_gracielle_yu": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 11,
+      "dreb": 3,
+      "tov": 3
+     },
+     "dnp": false
+    },
+    "p_yoobin_song": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 4,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ast": 1,
+      "oreb": 1,
+      "tov": 8,
+      "pf": 1
+     },
+     "dnp": false
+    },
+    "p_rachel_kang": {
+     "s": {
+      "fg2m": 0,
+      "fg2a": 6,
+      "oreb": 1,
+      "tov": 7,
+      "pf": 2
+     },
+     "dnp": false
+    },
+    "p_vivi_courliss": {
+     "s": {
+      "fg2m": 2,
+      "fg2a": 7,
+      "oreb": 10,
+      "dreb": 4,
+      "tov": 2
+     },
+     "dnp": false
+    },
+    "p_minji_park": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 4,
+      "ast": 1,
+      "tov": 2
+     },
+     "dnp": false
+    },
+    "p_rosemary_cheong": {
+     "s": {
+      "fg2m": 1,
+      "fg2a": 12,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ast": 1,
+      "dreb": 1,
+      "oreb": 4,
+      "tov": 5,
+      "pf": 4
+     },
+     "dnp": false
+    }
+   }
   }
  ]
 }
